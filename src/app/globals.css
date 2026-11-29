@@ -68,7 +68,21 @@
   border-color: var(--border);
 }
 
+/*
+ * Never let anything push the page wider than the screen. Phones zoom the
+ * whole page out to fit wide content, and Safari ignores overflow-x on body
+ * alone, so clip on both.
+ */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
 html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
@@ -79,7 +93,7 @@ body {
   font-family: var(--font-body), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-wrap: break-word;
 }
 
 /* A very faint paper grain so the background isn't a flat fill. */

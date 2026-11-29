@@ -122,12 +122,12 @@ export function CardDeck() {
   };
 
   return (
-    <div className="flex flex-col items-center gap-8 sm:flex-row sm:items-center sm:justify-center sm:gap-12">
+    <div className="flex flex-col items-center gap-16 sm:flex-row sm:items-center sm:justify-center sm:gap-12">
       {/* The pile */}
       <button
         type="button"
         onClick={draw}
-        className="group relative h-64 w-44 shrink-0 cursor-pointer"
+        className="group relative h-52 w-36 shrink-0 cursor-pointer sm:h-64 sm:w-44"
         aria-label={left === 0 ? "Shuffle the deck" : "Draw a card"}
       >
         {Array.from({ length: Math.min(4, Math.max(1, left)) }).map((_, i) => (
@@ -145,7 +145,7 @@ export function CardDeck() {
       </button>
 
       {/* The drawn card */}
-      <div className="flip-card h-[21rem] w-60 shrink-0">
+      <div className="flip-card h-[21rem] w-60 max-w-full shrink-0">
         <div className={`flip-inner h-full w-full ${flipped ? "is-flipped" : ""}`}>
           <div className="flip-face">
             <div className="grid h-full w-full place-items-center rounded-lg border-2 border-dashed border-[var(--border-strong)] p-6 text-center">

@@ -231,7 +231,7 @@ export function CompareEmpireFull() {
 
         {/* The rest of the suite: cards get a full row, hobby and tech share one */}
         <ClusterBlock cluster="Trading cards" className="mt-12" cols="lg:grid-cols-4" />
-        <div className="mt-12 grid gap-12 lg:grid-cols-5 lg:gap-6">
+        <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-5 lg:gap-6">
           <ClusterBlock cluster="Hobby" cols="" className="lg:col-span-2" />
           <ClusterBlock cluster="Tech" cols="" className="lg:col-span-2" />
           <ClusterBlock cluster="Beauty" cols="sm:grid-cols-1" />

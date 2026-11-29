@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Caveat, Fraunces, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
@@ -37,6 +37,17 @@ const description =
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://billyang.site";
 const title = `${profile.name} | Senior Data & AI Consultant, Sydney`;
 const ogImageAlt = "Bill Yang — Senior Consultant, Data & AI at Novigi";
+
+// Explicit so phones always render at device width, never a zoomed-out desktop layout.
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f5f0e6" },
+    { media: "(prefers-color-scheme: dark)", color: "#191713" },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

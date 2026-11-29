@@ -172,11 +172,11 @@ export function ShuttleRally() {
 
   return (
     <div className="flex flex-col border border-[var(--border-strong)] bg-surface">
-      <div className="flex items-baseline justify-between border-b border-[var(--border)] px-4 py-2.5">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 border-b border-[var(--border)] px-4 py-2.5">
         <p className="font-[family-name:var(--font-display)] text-lg text-foreground">
           Keep the rally going
         </p>
-        <p className="font-mono text-xs text-muted">
+        <p className="whitespace-nowrap font-mono text-xs text-muted">
           {score} hits &middot; best {best}
         </p>
       </div>

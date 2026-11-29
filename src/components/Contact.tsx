@@ -34,7 +34,7 @@ export function Contact() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={`mailto:${profile.email}`}
-              className="font-[family-name:var(--font-display)] text-2xl text-foreground underline decoration-accent decoration-2 underline-offset-[6px] transition-colors hover:text-accent sm:text-3xl"
+              className="min-w-0 break-all font-[family-name:var(--font-display)] text-xl text-foreground underline sm:break-normal min-[380px]:text-2xl decoration-accent decoration-2 underline-offset-[6px] transition-colors hover:text-accent sm:text-3xl"
             >
               {profile.email}
             </a>
