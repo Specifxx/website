@@ -1,26 +1,26 @@
 {
  "v": 1,
- "fetchedAt": "2026-11-28T10:53:28.007Z",
+ "fetchedAt": "2026-11-29T11:20:48.864Z",
  "sites": {
   "rift": {
    "stores": 289,
-   "products": 2692,
-   "updatedAt": "2026-11-27T18:40:59.878Z"
+   "products": 2697,
+   "updatedAt": "2026-11-28T17:31:18.888Z"
   },
   "dex": {
-   "stores": 936,
-   "products": 1830,
-   "updatedAt": "2026-11-28T03:39:00.850Z"
+   "stores": 934,
+   "products": 1817,
+   "updatedAt": "2026-11-29T02:21:17.812Z"
   },
   "op": {
    "stores": 505,
    "products": 8012,
-   "updatedAt": "2026-11-28T02:15:55.127Z"
+   "updatedAt": "2026-11-29T00:51:59.320Z"
   },
   "mtg": {
-   "stores": 837,
-   "products": 1792,
-   "updatedAt": "2026-11-28T03:14:19.693Z"
+   "stores": 838,
+   "products": 1789,
+   "updatedAt": "2026-11-29T01:57:21.230Z"
   },
   "wargame": {
    "stores": 401,
@@ -34,38 +34,38 @@
   },
   "kaeyoung": {
    "stores": 160,
-   "products": 4890,
-   "updatedAt": "2026-11-27T16:52:45.003Z"
+   "products": 4874,
+   "updatedAt": "2026-11-28T15:48:05.064Z"
   },
   "cam": {
    "stores": 33,
    "products": 1033,
-   "updatedAt": "2026-11-28T07:50:57.224Z"
+   "updatedAt": "2026-11-29T07:29:38.650Z"
   },
   "gundam": {
-   "stores": 380,
-   "products": 1257,
-   "updatedAt": "2026-11-28T01:28:04.509Z"
+   "stores": 381,
+   "products": 1255,
+   "updatedAt": "2026-11-28T23:41:16.514Z"
   },
   "lorcana": {
    "stores": 596,
-   "products": 1663,
-   "updatedAt": "2026-11-27T16:41:23.803Z"
+   "products": 1664,
+   "updatedAt": "2026-11-28T15:32:52.935Z"
   },
   "ygo": {
-   "stores": 594,
+   "stores": 595,
    "products": 1341,
-   "updatedAt": "2026-11-28T07:44:07.802Z"
+   "updatedAt": "2026-11-29T07:22:11.523Z"
   },
   "cyberpunk": {
    "stores": 256,
    "products": 546,
-   "updatedAt": "2026-11-28T07:53:26.463Z"
+   "updatedAt": "2026-11-29T07:30:50.269Z"
   },
   "bandai": {
    "stores": 415,
    "products": 225,
-   "updatedAt": "2026-11-27T12:14:25.945Z"
+   "updatedAt": "2026-11-28T11:42:31.030Z"
   }
  }
 }
