@@ -4,40 +4,34 @@ import { skills } from "@/data/profile";
 
 export function Skills() {
   return (
-    <section id="skills" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
-      <SectionHeading
-        index="06"
-        kicker="Toolkit"
-        title="The stack I reach for"
-        description="Spanning quantitative modelling, machine learning, and production engineering."
-      />
+    <section id="skills" className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+      <SectionHeading kicker="the toolbox" title="Tools I actually use" />
 
-      <div className="grid gap-5 md:grid-cols-2">
+      <dl className="max-w-4xl divide-y divide-[var(--border)] border-y border-[var(--border-strong)]">
         {skills.map((group, i) => (
-          <Reveal key={group.category} delay={i * 0.06}>
-            <div className="h-full rounded-2xl border border-[var(--border)] bg-surface p-6">
-              <div className="mb-5 flex items-center gap-3">
-                <span className="font-mono text-xs text-faint">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
-                  {group.category}
-                </h3>
-              </div>
-              <div className="flex flex-wrap gap-2">
-                {group.items.map((item) => (
-                  <span
-                    key={item}
-                    className="rounded-lg border border-[var(--border)] bg-[var(--surface-raised)] px-3 py-1.5 text-sm text-muted transition-colors hover:border-accent hover:text-foreground"
-                  >
-                    {item}
+          <Reveal key={group.category} delay={i * 0.05}>
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-2 py-5 sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-8">
+              <dt className="font-[family-name:var(--font-display)] text-lg text-foreground">
+                {group.category}
+              </dt>
+              <dd className="leading-relaxed text-muted">
+                {group.items.map((item, j) => (
+                  <span key={item}>
+                    <span className="transition-colors hover:text-accent">{item}</span>
+                    {j < group.items.length - 1 ? (
+                      <>
+                        <span aria-hidden className="mx-2 text-faint">
+                          /
+                        </span>{" "}
+                      </>
+                    ) : null}
                   </span>
                 ))}
-              </div>
+              </dd>
             </div>
           </Reveal>
         ))}
-      </div>
+      </dl>
     </section>
   );
 }
