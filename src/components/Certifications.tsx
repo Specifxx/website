@@ -1,4 +1,4 @@
-import { Award, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Reveal } from "./ui/Reveal";
 import { SectionHeading } from "./ui/SectionHeading";
 import { certificationCount, certifications } from "@/data/experience";
@@ -11,9 +11,9 @@ export function Certifications() {
     >
       <SectionHeading
         index="05"
-        kicker="Credentials"
+        kicker="the paperwork"
         title="Certifications"
-        description={`${certificationCount} professional certifications across cloud, data engineering, and AI/ML.`}
+        description={`${certificationCount} of them, across cloud, data engineering and AI/ML.`}
       />
 
       <div className="grid gap-5 lg:grid-cols-3">
@@ -23,11 +23,8 @@ export function Certifications() {
             delay={i * 0.06}
             className={group.certs.length > 5 ? "lg:col-span-2" : ""}
           >
-            <div className="h-full rounded-2xl border border-[var(--border)] bg-surface p-6">
+            <div className="h-full rounded-md border border-[var(--border)] bg-surface p-6">
               <div className="mb-5 flex items-center gap-3">
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-[var(--border-strong)] bg-[var(--surface-raised)] text-accent">
-                  <Award className="h-4 w-4" />
-                </span>
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">
                     {group.issuer}

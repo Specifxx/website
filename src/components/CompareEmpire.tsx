@@ -36,7 +36,7 @@ function SiteCard({ site }: { site: SuiteSite }) {
       href={site.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="card-glow group flex h-full flex-col rounded-2xl border border-[var(--border)] bg-surface p-5"
+      className="card-glow group flex h-full flex-col rounded-md border border-[var(--border)] bg-surface p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2.5">
@@ -119,18 +119,18 @@ export function CompareEmpireFull() {
       <div className="relative mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
         <SectionHeading
           index="01"
-          kicker="Founder · Compare Empire"
+          kicker="every site, in one place"
           title={`Compare Empire: a suite of ${SITE_COUNT} websites`}
           description="Price comparison sites that people actually use. Each one reads hundreds of independent stores every day, matches every listing to the right product and shows the cheapest place to buy, in the shopper's own currency. I design, build and run all fourteen. The store and product counts below are read from each site's own data every day."
         />
 
         {/* Suite stats */}
         <Reveal>
-          <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--border)] sm:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-y-8 border-y border-[var(--border-strong)] py-8 sm:grid-cols-3">
             {suiteStats.map((s, i) => (
               <div
                 key={s.label}
-                className={`flex flex-col bg-surface p-5 ${
+                className={`flex flex-col pr-4 ${
                   i === 0 && suiteStats.length % 2 === 1 ? "col-span-2 sm:col-span-1" : ""
                 }`}
               >
@@ -148,7 +148,7 @@ export function CompareEmpireFull() {
                     </span>
                   ) : null}
                 </dt>
-                <dd className="order-1 font-mono text-3xl font-semibold tracking-tight text-accent">
+                <dd className="order-1 font-[family-name:var(--font-display)] text-4xl font-semibold text-foreground">
                   {s.value}
                 </dd>
               </div>
@@ -159,7 +159,7 @@ export function CompareEmpireFull() {
         {/* Traffic across every site */}
         <Reveal delay={0.05} className="mt-6">
           <figure>
-            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
               <Image
                 src={suiteProof.src}
                 alt={suiteProof.alt}
@@ -176,11 +176,10 @@ export function CompareEmpireFull() {
 
         {/* Flagship */}
         <Reveal delay={0.05} className="mt-6">
-          <article className="relative overflow-hidden rounded-2xl border border-accent/30 bg-surface p-6 sm:p-8">
-            <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-accent/10 blur-3xl" />
+          <article className="relative overflow-hidden rounded-md border border-accent/30 bg-surface p-6 sm:p-8">
             <div className="relative">
               <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-accent">
+                <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/50 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-accent">
                   <Crown className="h-3 w-3" />
                   Flagship · Live
                 </span>
@@ -194,7 +193,7 @@ export function CompareEmpireFull() {
                     </p>
                   </div>
                   <div className="text-right">
-                    <div className="font-mono text-3xl font-semibold text-accent">
+                    <div className="font-[family-name:var(--font-display)] text-3xl font-semibold text-foreground">
                       {flagship.metric.value}
                     </div>
                     <div className="text-[0.65rem] uppercase tracking-wide text-faint">
@@ -220,7 +219,7 @@ export function CompareEmpireFull() {
                   href={flagship.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-transform hover:-translate-y-0.5"
+                  className="group mt-7 inline-flex items-center gap-2 btn-ink"
                 >
                   Visit RiftCompare
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -240,7 +239,7 @@ export function CompareEmpireFull() {
 
         {/* How it runs */}
         <Reveal className="mt-14">
-          <div className="rounded-2xl border border-[var(--border)] bg-background-soft p-6 sm:p-8">
+          <div className="rounded-md border border-[var(--border)] bg-background-soft p-6 sm:p-8">
             <h3 className="text-lg font-semibold tracking-tight text-foreground">
               How one person runs fourteen sites
             </h3>
@@ -279,17 +278,17 @@ export function CompareEmpire() {
       <div className="relative mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
         <SectionHeading
           index="02"
-          kicker="Founder · Compare Empire"
+          kicker="the side project that got a bit out of hand"
           title="Compare Empire"
           description={`A suite of ${SITE_COUNT} price-comparison websites I design, build and run on my own, for trading cards, hobby gear, tech and K-beauty, led by RiftCompare. Each one reads hundreds of stores a day and shows shoppers the cheapest place to buy.`}
         />
 
         <Reveal>
-          <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--border)] lg:grid-cols-4">
+          <dl className="grid grid-cols-2 gap-y-8 border-y border-[var(--border-strong)] py-8 lg:grid-cols-4">
             {homeStats.map((s) => (
-              <div key={s.label} className="flex flex-col bg-surface p-5">
+              <div key={s.label} className="flex flex-col pr-4">
                 <dt className="order-2 mt-1.5 text-xs leading-snug text-muted">{s.label}</dt>
-                <dd className="order-1 font-mono text-3xl font-semibold tracking-tight text-accent">
+                <dd className="order-1 font-[family-name:var(--font-display)] text-4xl font-semibold text-foreground">
                   {s.value}
                 </dd>
               </div>
@@ -299,7 +298,7 @@ export function CompareEmpire() {
 
         <Reveal delay={0.05} className="mt-6">
           <figure>
-            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
               <Image
                 src={suiteProof.src}
                 alt={suiteProof.alt}
@@ -315,14 +314,14 @@ export function CompareEmpire() {
         </Reveal>
 
         <Reveal delay={0.1} className="mt-8">
-          <div className="flex flex-col gap-5 rounded-2xl border border-[var(--border)] bg-background-soft p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="flex flex-col gap-5 rounded-md border border-[var(--border)] bg-background-soft p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <p className="text-sm leading-relaxed text-muted">
-              <span className="font-medium text-foreground">The sites: </span>
+              <span className="hand mr-1 text-xl text-accent">the sites:</span>
               {names.join(" · ")}
             </p>
             <Link
               href="/compare-empire/"
-              className="group inline-flex shrink-0 items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-transform hover:-translate-y-0.5"
+              className="group inline-flex shrink-0 items-center gap-2 btn-ink"
             >
               See every site
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

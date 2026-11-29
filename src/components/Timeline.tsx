@@ -9,12 +9,12 @@ export function Timeline() {
       className="relative border-t border-[var(--border)] bg-background-soft"
     >
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
-        <SectionHeading index="07" kicker="Trajectory" title="Education & experience" />
+        <SectionHeading kicker="the timeline" title="How I got here" />
 
         <div className="relative ml-2 border-l border-[var(--border-strong)] pl-8 sm:ml-3 sm:pl-10">
           {timeline.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.08}>
-              <div className="relative pb-12 last:pb-0">
+              <div className={`relative ${i < timeline.length - 1 ? "pb-12" : ""}`}>
                 <span className="absolute -left-[2.6rem] top-1.5 grid h-4 w-4 place-items-center rounded-full border border-accent bg-background sm:-left-[3.1rem]">
                   <span className="h-1.5 w-1.5 rounded-full bg-accent" />
                 </span>

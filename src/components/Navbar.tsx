@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import { Mail, Menu, X } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./ui/Icons";
 import { profile } from "@/data/profile";
@@ -11,9 +10,7 @@ const links = [
   { href: "#compare-empire", label: "Compare Empire" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
-  { href: "#skills", label: "Skills" },
-  { href: "#path", label: "Path" },
-  { href: "#contact", label: "Contact" },
+  { href: "#hobbies", label: "Off the clock" },
 ];
 
 export function Navbar() {
@@ -65,7 +62,7 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled || mobileOpen
-          ? "border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--background)_82%,transparent)] backdrop-blur-xl"
+          ? "border-b border-[var(--border)] bg-background"
           : "border-b border-transparent"
       }`}
     >
@@ -75,14 +72,10 @@ export function Navbar() {
           className="group flex items-center gap-2.5 text-sm font-semibold tracking-tight"
           onClick={() => setMobileOpen(false)}
         >
-          <Image
-            src="/bill-yang.png"
-            alt={profile.name}
-            width={28}
-            height={28}
-            className="h-7 w-7 rounded-full object-cover ring-1 ring-[var(--border-strong)] transition-all group-hover:ring-accent"
-          />
-          <span className="hidden text-foreground sm:inline">{profile.name}</span>
+          <span className="font-[family-name:var(--font-display)] text-lg font-semibold text-foreground">
+            {profile.name}
+            <span className="text-accent">.</span>
+          </span>
         </a>
 
         <div className="hidden items-center gap-1 md:flex">
@@ -90,9 +83,9 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className={`rounded-md px-3 py-1.5 text-sm transition-colors ${
+              className={`px-3 py-1.5 text-sm underline-offset-[6px] transition-colors ${
                 active === link.href
-                  ? "text-accent"
+                  ? "text-foreground underline decoration-accent decoration-2"
                   : "text-muted hover:text-foreground"
               }`}
             >
@@ -101,31 +94,9 @@ export function Navbar() {
           ))}
         </div>
 
-        <div className="hidden items-center gap-2 md:flex">
-          <a
-            href={profile.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="grid h-9 w-9 place-items-center rounded-md border border-[var(--border)] text-muted transition-colors hover:border-accent hover:text-accent"
-          >
-            <LinkedinIcon className="h-4 w-4" />
-          </a>
-          <a
-            href={profile.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="grid h-9 w-9 place-items-center rounded-md border border-[var(--border)] text-muted transition-colors hover:border-accent hover:text-accent"
-          >
-            <GithubIcon className="h-4 w-4" />
-          </a>
-          <a
-            href={`mailto:${profile.email}`}
-            className="flex items-center gap-2 rounded-md bg-accent px-3.5 py-2 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-opacity hover:opacity-90"
-          >
-            <Mail className="h-4 w-4" />
-            Get in touch
+        <div className="hidden items-center md:flex">
+          <a href="#contact" className="btn-ink !py-1.5 !text-sm">
+            Say hi
           </a>
         </div>
 
@@ -143,7 +114,7 @@ export function Navbar() {
       {mobileOpen ? (
         <div
           id="mobile-nav-panel"
-          className="border-t border-[var(--border)] bg-surface px-5 py-4 sm:px-8 md:hidden"
+          className="border-t border-[var(--border)] bg-background px-5 py-4 sm:px-8 md:hidden"
         >
           <div className="flex flex-col gap-1">
             {links.map((link) => (
@@ -153,7 +124,7 @@ export function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className={`rounded-md px-3 py-2.5 text-sm transition-colors ${
                   active === link.href
-                    ? "bg-accent/10 text-accent"
+                    ? "bg-[var(--surface-raised)] text-foreground"
                     : "text-muted hover:bg-[var(--surface-raised)] hover:text-foreground"
                 }`}
               >
@@ -184,10 +155,10 @@ export function Navbar() {
             <a
               href={`mailto:${profile.email}`}
               onClick={() => setMobileOpen(false)}
-              className="flex flex-1 items-center justify-center gap-2 rounded-md bg-accent px-3.5 py-2.5 text-sm font-medium text-on-accent shadow-sm shadow-accent/20"
+              className="btn-ink flex-1 justify-center"
             >
               <Mail className="h-4 w-4" />
-              Get in touch
+              Say hi
             </a>
           </div>
         </div>

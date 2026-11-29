@@ -17,14 +17,12 @@ import {
 function SpotlightCard({ project, index }: { project: Project; index: number }) {
   return (
     <Reveal delay={index * 0.1}>
-      <article className="card-glow relative flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-surface p-7 sm:p-8">
-        <div className="pointer-events-none absolute -right-16 -top-16 h-44 w-44 rounded-full bg-accent/10 blur-3xl" />
+      <article className="card-glow relative flex h-full flex-col overflow-hidden rounded-md border border-[var(--border)] bg-surface p-7 sm:p-8">
 
         <div className="relative mb-6 flex items-start justify-between gap-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-accent">
+            <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/50 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-accent">
               <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-75" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
               </span>
               Featured · Live
@@ -40,7 +38,7 @@ function SpotlightCard({ project, index }: { project: Project; index: number }) 
           </div>
           {project.metric ? (
             <div className="shrink-0 text-right">
-              <div className="font-mono text-3xl font-semibold text-accent">
+              <div className="font-[family-name:var(--font-display)] text-3xl font-semibold text-foreground">
                 {project.metric.value}
               </div>
               <div className="text-[0.65rem] uppercase tracking-wide text-faint">
@@ -67,7 +65,7 @@ function SpotlightCard({ project, index }: { project: Project; index: number }) 
 
         {project.proof ? (
           <figure className="relative mt-6">
-            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
               <Image
                 src={project.proof.src}
                 alt={project.proof.alt}
@@ -99,7 +97,7 @@ function SpotlightCard({ project, index }: { project: Project; index: number }) 
               href={project.demo}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-transform hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2 btn-ink"
             >
               <ExternalLink className="h-4 w-4" />
               Visit {project.title}
@@ -133,7 +131,7 @@ function ProjectCard({ project }: { project: Project }) {
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.97 }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-      className="card-glow group flex flex-col rounded-2xl border border-[var(--border)] bg-surface p-6"
+      className="card-glow group flex flex-col rounded-md border border-[var(--border)] bg-surface p-6"
     >
       <div className="mb-5 flex items-start justify-between gap-4">
         <div className="flex flex-wrap items-center gap-2">
@@ -141,7 +139,7 @@ function ProjectCard({ project }: { project: Project }) {
             {project.domain}
           </span>
           {project.demo ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-2.5 py-1 font-mono text-[0.6rem] uppercase tracking-wider text-accent">
+            <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/50 px-2.5 py-1 font-mono text-[0.6rem] uppercase tracking-wider text-accent">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
               Live
             </span>
@@ -154,7 +152,7 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
         {project.metric ? (
           <div className="text-right">
-            <div className="font-mono text-lg font-semibold text-accent">
+            <div className="font-[family-name:var(--font-display)] text-xl font-semibold text-foreground">
               {project.metric.value}
             </div>
             <div className="text-[0.65rem] uppercase tracking-wide text-faint">
@@ -230,9 +228,9 @@ export function Projects() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
         <SectionHeading
           index="04"
-          kicker="Portfolio"
+          kicker="weekend projects, uni projects, and a few that escaped"
           title="More things I've built"
-          description="Beyond Compare Empire: live products, quant systems and machine-learning work, from university projects to tools people use today."
+          description="Everything that isn't Compare Empire: live products, trading bots and machine-learning work, from uni assignments to tools people use today."
         />
 
         {spotlightProjects.length > 0 ? (
@@ -247,15 +245,15 @@ export function Projects() {
         </div>
         ) : null}
 
-        <Reveal className="mb-10 flex flex-wrap gap-2">
+        <Reveal className="mb-10 flex flex-wrap gap-x-5 gap-y-2">
           {domains.map((d) => (
             <button
               key={d}
               onClick={() => setFilter(d)}
-              className={`rounded-full border px-4 py-1.5 text-sm transition-colors ${
+              className={`border-b-2 px-1 py-1 text-sm transition-colors ${
                 filter === d
-                  ? "border-accent bg-accent/10 text-accent"
-                  : "border-[var(--border)] text-muted hover:border-[var(--border-strong)] hover:text-foreground"
+                  ? "border-accent text-foreground"
+                  : "border-transparent text-muted hover:text-foreground"
               }`}
             >
               {d}

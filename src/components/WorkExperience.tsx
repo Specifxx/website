@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "./ui/Reveal";
 import { SectionHeading } from "./ui/SectionHeading";
 import { clientEngagements } from "@/data/experience";
@@ -14,23 +14,23 @@ export function WorkExperience() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading
             index="03"
-            kicker="Career"
-            title="Work Experience"
+            kicker="the day job, so far"
+            title="Where I've worked"
             description="Consulting engagements from my time at Deloitte (Feb 2023 – Aug 2026), most recent first. Client names are withheld per standard consulting confidentiality practice."
           />
           <Reveal delay={0.1} className="mb-12">
             <Link
               href="/ai-experience/"
-              className="group inline-flex items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-surface px-4 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-accent hover:text-accent"
+              className="btn-line group"
             >
-              <Sparkles className="h-4 w-4 text-accent" />
-              View AI Experience
+              My AI work in detail
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </Reveal>
         </div>
 
         <Reveal>
-          <div className="relative rounded-2xl border border-[var(--border)] bg-surface p-6 sm:p-8">
+          <div className="relative rounded-md border border-[var(--border)] bg-surface p-6 sm:p-8">
             <ol className="max-h-[560px] space-y-6 overflow-y-auto pr-2 sm:max-h-[640px]">
               {clientEngagements.map((engagement) => (
                 <li

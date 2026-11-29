@@ -1,15 +1,16 @@
 # Bill Yang — Personal Website
 
-A sophisticated personal portfolio for job applications, built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, and **Motion**. Dark, quant-engineer aesthetic with an interactive node-network hero, scroll reveals, and a filterable project gallery wired to real GitHub repositories.
+Bill's personal site, built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, and **Motion**. Paper-and-ink look: Fraunces headings, IBM Plex body, Caveat for the handwritten margin notes, one red-pen accent.
 
 ## Sections
 
-- **Hero** — animated particle network, rotating role titles, availability badge.
-- **About** — bio plus a live stat grid.
-- **Work** — filterable project cards (Quant / ML / Data / Software) linking to source and live demos.
-- **Skills** — grouped toolkit.
-- **Path** — education and experience timeline.
-- **Contact** — email + GitHub call-to-action.
+- **Hero** — taped-on polaroids and a "what is Bill probably doing right now" Sydney clock.
+- **About** — bio plus the numbers, written up as a receipt.
+- **Compare Empire**, **Work**, **Projects**, **Certifications**, **Skills**, **Timeline**.
+- **Off the clock** — hobbies, a badminton rally mini-game, and a deck of "Bill cards" to draw.
+- **Contact** — email + GitHub/LinkedIn.
+
+Easter egg: type "knicks" anywhere on the page.
 
 ## Run locally
 

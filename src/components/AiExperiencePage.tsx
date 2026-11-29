@@ -21,7 +21,7 @@ export function AiExperiencePage() {
             href="/ai-experience.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-transform hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2 btn-ink"
           >
             <Download className="h-4 w-4" />
             Download PDF
@@ -66,7 +66,7 @@ export function AiExperiencePage() {
             <div className="space-y-6">
               {professionalAiExperience.map((eng, i) => (
                 <Reveal key={`${eng.client}-${eng.period}`} delay={i * 0.05}>
-                  <article className="card-glow rounded-2xl border border-[var(--border)] bg-surface p-6 sm:p-7">
+                  <article className="card-glow rounded-md border border-[var(--border)] bg-surface p-6 sm:p-7">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                       <h3 className="text-base font-semibold text-foreground">
                         {eng.client}
@@ -130,7 +130,7 @@ export function AiExperiencePage() {
             <div className="space-y-6">
               {personalAiExperience.map((item, i) => (
                 <Reveal key={item.title} delay={i * 0.05}>
-                  <article className="card-glow rounded-2xl border border-dashed border-[var(--border-strong)] bg-surface p-6 sm:p-7">
+                  <article className="card-glow rounded-md border border-dashed border-[var(--border-strong)] bg-surface p-6 sm:p-7">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                       <h3 className="text-base font-semibold text-foreground">
                         {item.title}
@@ -169,7 +169,7 @@ export function AiExperiencePage() {
             </div>
           </div>
 
-          <Reveal className="mt-16 rounded-2xl border border-[var(--border)] bg-surface p-6 text-center sm:p-8">
+          <Reveal className="mt-16 rounded-md border border-[var(--border)] bg-surface p-6 text-center sm:p-8">
             <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full ring-4 ring-accent/15">
               <Image
                 src="/bill-yang.png"
@@ -184,7 +184,7 @@ export function AiExperiencePage() {
             </p>
             <a
               href={`mailto:${profile.email}`}
-              className="mt-3 inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-on-accent shadow-sm shadow-accent/20 transition-transform hover:-translate-y-0.5"
+              className="mt-3 inline-flex items-center gap-2 btn-ink"
             >
               Get in touch — {profile.email}
             </a>
