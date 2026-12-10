@@ -1,26 +1,26 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-09T15:29:37.174Z",
+ "fetchedAt": "2026-12-10T17:17:42.434Z",
  "sites": {
   "rift": {
    "stores": 287,
-   "products": 2711,
-   "updatedAt": "2026-12-08T20:42:27.125Z"
+   "products": 2713,
+   "updatedAt": "2026-12-10T09:51:07.630Z"
   },
   "dex": {
-   "stores": 931,
-   "products": 1857,
-   "updatedAt": "2026-12-09T05:47:05.214Z"
+   "stores": 933,
+   "products": 1853,
+   "updatedAt": "2026-12-10T09:44:06.761Z"
   },
   "op": {
    "stores": 505,
-   "products": 8029,
-   "updatedAt": "2026-12-09T04:25:19.275Z"
+   "products": 8030,
+   "updatedAt": "2026-12-10T08:35:52.259Z"
   },
   "mtg": {
-   "stores": 840,
-   "products": 1806,
-   "updatedAt": "2026-12-09T08:59:50.842Z"
+   "stores": 839,
+   "products": 1832,
+   "updatedAt": "2026-12-10T09:22:49.751Z"
   },
   "wargame": {
    "stores": 400,
@@ -34,38 +34,38 @@
   },
   "kaeyoung": {
    "stores": 160,
-   "products": 5335,
-   "updatedAt": "2026-12-08T18:50:28.732Z"
+   "products": 5328,
+   "updatedAt": "2026-12-09T21:32:35.660Z"
   },
   "cam": {
    "stores": 33,
    "products": 1033,
-   "updatedAt": "2026-12-09T11:25:07.039Z"
+   "updatedAt": "2026-12-10T03:03:23.053Z"
   },
   "gundam": {
    "stores": 382,
-   "products": 1255,
-   "updatedAt": "2026-12-09T03:45:37.106Z"
+   "products": 1257,
+   "updatedAt": "2026-12-10T07:38:43.888Z"
   },
   "lorcana": {
    "stores": 597,
-   "products": 1657,
-   "updatedAt": "2026-12-08T18:28:36.949Z"
+   "products": 1661,
+   "updatedAt": "2026-12-09T21:00:24.157Z"
   },
   "ygo": {
-   "stores": 592,
+   "stores": 594,
    "products": 1346,
-   "updatedAt": "2026-12-09T11:15:20.434Z"
+   "updatedAt": "2026-12-10T14:27:06.091Z"
   },
   "cyberpunk": {
-   "stores": 253,
+   "stores": 254,
    "products": 545,
-   "updatedAt": "2026-12-09T11:28:49.898Z"
+   "updatedAt": "2026-12-10T14:31:00.068Z"
   },
   "bandai": {
-   "stores": 415,
-   "products": 240,
-   "updatedAt": "2026-12-08T14:22:26.304Z"
+   "stores": 416,
+   "products": 243,
+   "updatedAt": "2026-12-09T16:38:29.349Z"
   }
  }
 }
