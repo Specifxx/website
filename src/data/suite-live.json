@@ -1,26 +1,26 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-15T22:08:55.608Z",
+ "fetchedAt": "2026-12-16T13:44:51.793Z",
  "sites": {
   "rift": {
    "stores": 287,
-   "products": 2744,
-   "updatedAt": "2026-12-15T16:29:37.927Z"
+   "products": 2745,
+   "updatedAt": "2026-12-16T10:43:26.570Z"
   },
   "dex": {
-   "stores": 927,
-   "products": 1869,
-   "updatedAt": "2026-12-15T16:40:10.929Z"
+   "stores": 926,
+   "products": 1873,
+   "updatedAt": "2026-12-16T10:12:52.108Z"
   },
   "op": {
-   "stores": 503,
-   "products": 8069,
-   "updatedAt": "2026-12-15T15:00:21.918Z"
+   "stores": 502,
+   "products": 8072,
+   "updatedAt": "2026-12-16T09:16:04.896Z"
   },
   "mtg": {
-   "stores": 840,
-   "products": 1778,
-   "updatedAt": "2026-12-15T16:44:40.628Z"
+   "stores": 839,
+   "products": 1776,
+   "updatedAt": "2026-12-16T10:12:02.862Z"
   },
   "wargame": {
    "stores": 400,
@@ -34,38 +34,38 @@
   },
   "kaeyoung": {
    "stores": 173,
-   "products": 6201,
-   "updatedAt": "2026-12-15T02:14:07.831Z"
+   "products": 6427,
+   "updatedAt": "2026-12-16T03:01:53.584Z"
   },
   "cam": {
    "stores": 33,
    "products": 1033,
-   "updatedAt": "2026-12-15T15:26:07.474Z"
+   "updatedAt": "2026-12-16T08:35:46.090Z"
   },
   "gundam": {
    "stores": 382,
    "products": 1248,
-   "updatedAt": "2026-12-15T13:56:46.516Z"
+   "updatedAt": "2026-12-16T08:34:24.032Z"
   },
   "lorcana": {
    "stores": 596,
-   "products": 1656,
-   "updatedAt": "2026-12-15T01:46:10.830Z"
+   "products": 1655,
+   "updatedAt": "2026-12-16T02:21:15.228Z"
   },
   "ygo": {
    "stores": 593,
    "products": 1346,
-   "updatedAt": "2026-12-15T19:30:55.954Z"
+   "updatedAt": "2026-12-16T11:44:49.024Z"
   },
   "cyberpunk": {
    "stores": 253,
    "products": 545,
-   "updatedAt": "2026-12-15T19:35:05.649Z"
+   "updatedAt": "2026-12-16T11:46:36.066Z"
   },
   "bandai": {
-   "stores": 415,
-   "products": 244,
-   "updatedAt": "2026-12-14T19:08:52.807Z"
+   "stores": 413,
+   "products": 245,
+   "updatedAt": "2026-12-15T23:01:07.661Z"
   }
  }
 }
