@@ -1,26 +1,26 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-18T08:46:38.838Z",
+ "fetchedAt": "2026-12-19T08:34:39.152Z",
  "sites": {
   "rift": {
-   "stores": 287,
+   "stores": 288,
    "products": 2764,
-   "updatedAt": "2026-12-18T00:05:07.424Z"
+   "updatedAt": "2026-12-19T00:04:33.851Z"
   },
   "dex": {
-   "stores": 932,
-   "products": 1879,
-   "updatedAt": "2026-12-18T02:04:56.909Z"
+   "stores": 933,
+   "products": 1892,
+   "updatedAt": "2026-12-19T02:00:54.053Z"
   },
   "op": {
    "stores": 502,
-   "products": 8073,
-   "updatedAt": "2026-12-17T23:05:46.588Z"
+   "products": 8113,
+   "updatedAt": "2026-12-18T23:04:57.896Z"
   },
   "mtg": {
-   "stores": 841,
-   "products": 1781,
-   "updatedAt": "2026-12-18T02:12:22.046Z"
+   "stores": 843,
+   "products": 1782,
+   "updatedAt": "2026-12-19T02:02:29.337Z"
   },
   "wargame": {
    "stores": 400,
@@ -28,44 +28,44 @@
    "updatedAt": "2026-12-15T15:06:15.582Z"
   },
   "figure": {
-   "stores": 200,
-   "products": 2849,
-   "updatedAt": "2026-12-18T04:20:17.498Z"
+   "stores": 202,
+   "products": 2911,
+   "updatedAt": "2026-12-18T14:51:05.946Z"
   },
   "kaeyoung": {
    "stores": 173,
-   "products": 6472,
-   "updatedAt": "2026-12-17T13:41:42.002Z"
+   "products": 6491,
+   "updatedAt": "2026-12-18T13:20:45.117Z"
   },
   "cam": {
    "stores": 33,
    "products": 1036,
-   "updatedAt": "2026-12-18T05:25:28.262Z"
+   "updatedAt": "2026-12-19T00:31:03.505Z"
   },
   "gundam": {
-   "stores": 382,
-   "products": 1246,
-   "updatedAt": "2026-12-17T22:05:15.002Z"
+   "stores": 381,
+   "products": 138,
+   "updatedAt": "2026-12-18T21:59:43.043Z"
   },
   "lorcana": {
-   "stores": 595,
-   "products": 1655,
-   "updatedAt": "2026-12-17T13:06:50.504Z"
+   "stores": 596,
+   "products": 376,
+   "updatedAt": "2026-12-18T12:46:53.896Z"
   },
   "ygo": {
-   "stores": 592,
+   "stores": 602,
    "products": 1348,
-   "updatedAt": "2026-12-18T05:17:12.178Z"
+   "updatedAt": "2026-12-19T05:06:02.959Z"
   },
   "cyberpunk": {
-   "stores": 253,
+   "stores": 259,
    "products": 17,
-   "updatedAt": "2026-12-18T05:27:35.688Z"
+   "updatedAt": "2026-12-19T05:16:47.345Z"
   },
   "bandai": {
-   "stores": 414,
-   "products": 245,
-   "updatedAt": "2026-12-17T09:46:06.693Z"
+   "stores": 413,
+   "products": 246,
+   "updatedAt": "2026-12-18T09:32:46.956Z"
   }
  }
 }
