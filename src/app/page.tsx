@@ -4,7 +4,6 @@ import { TechMarquee } from "@/components/TechMarquee";
 import { About } from "@/components/About";
 import { CompareEmpire } from "@/components/CompareEmpire";
 import { WorkExperience } from "@/components/WorkExperience";
-import { Projects } from "@/components/Projects";
 import { Skills } from "@/components/Skills";
 import { Certifications } from "@/components/Certifications";
 import { Timeline } from "@/components/Timeline";
@@ -24,7 +23,6 @@ export default function Home() {
         <About />
         <CompareEmpire />
         <WorkExperience />
-        <Projects />
         <Certifications />
         <Skills />
         <Timeline />

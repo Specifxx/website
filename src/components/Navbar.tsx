@@ -9,7 +9,6 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#compare-empire", label: "Compare Empire" },
   { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Projects" },
   { href: "#hobbies", label: "Off the clock" },
 ];
 
