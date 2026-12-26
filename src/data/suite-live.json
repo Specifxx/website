@@ -1,36 +1,36 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-25T09:29:58.173Z",
+ "fetchedAt": "2026-12-26T09:04:02.505Z",
  "sites": {
   "rift": {
    "stores": 288,
    "products": 2779,
-   "updatedAt": "2026-12-25T00:32:38.056Z"
+   "updatedAt": "2026-12-26T00:50:36.605Z"
   },
   "dex": {
-   "stores": 927,
-   "products": 1511,
-   "updatedAt": "2026-12-25T03:00:04.800Z"
+   "stores": 928,
+   "products": 1499,
+   "updatedAt": "2026-12-26T02:54:15.311Z"
   },
   "op": {
    "stores": 502,
    "products": 8119,
-   "updatedAt": "2026-12-24T23:48:38.049Z"
+   "updatedAt": "2026-12-25T23:47:19.605Z"
   },
   "mtg": {
-   "stores": 857,
-   "products": 1606,
-   "updatedAt": "2026-12-25T03:02:39.793Z"
+   "stores": 858,
+   "products": 1604,
+   "updatedAt": "2026-12-26T02:57:36.993Z"
   },
   "wargame": {
    "stores": 398,
    "products": 6640,
-   "updatedAt": "2026-12-24T23:54:01.902Z"
+   "updatedAt": "2026-12-25T23:48:15.307Z"
   },
   "figure": {
    "stores": 200,
-   "products": 2973,
-   "updatedAt": "2026-12-24T16:14:14.772Z"
+   "products": 2989,
+   "updatedAt": "2026-12-25T15:50:51.920Z"
   },
   "kaeyoung": {
    "stores": 173,
@@ -39,33 +39,33 @@
   },
   "cam": {
    "stores": 33,
-   "products": 1046,
-   "updatedAt": "2026-12-25T01:21:46.262Z"
+   "products": 1050,
+   "updatedAt": "2026-12-26T01:12:37.730Z"
   },
   "gundam": {
-   "stores": 390,
+   "stores": 389,
    "products": 138,
-   "updatedAt": "2026-12-24T22:54:48.311Z"
+   "updatedAt": "2026-12-25T22:55:02.964Z"
   },
   "lorcana": {
    "stores": 612,
    "products": 376,
-   "updatedAt": "2026-12-24T13:54:42.664Z"
+   "updatedAt": "2026-12-25T13:49:45.834Z"
   },
   "ygo": {
    "stores": 602,
    "products": 1350,
-   "updatedAt": "2026-12-25T05:56:43.782Z"
+   "updatedAt": "2026-12-26T05:49:29.340Z"
   },
   "cyberpunk": {
    "stores": 260,
    "products": 17,
-   "updatedAt": "2026-12-25T06:05:47.687Z"
+   "updatedAt": "2026-12-26T05:57:25.223Z"
   },
   "bandai": {
-   "stores": 414,
-   "products": 245,
-   "updatedAt": "2026-12-24T10:18:02.780Z"
+   "stores": 413,
+   "products": 247,
+   "updatedAt": "2026-12-25T10:27:22.812Z"
   }
  }
 }
