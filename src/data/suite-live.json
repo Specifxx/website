@@ -1,36 +1,36 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-27T09:26:31.259Z",
+ "fetchedAt": "2026-12-28T10:22:30.826Z",
  "sites": {
   "rift": {
    "stores": 288,
    "products": 2780,
-   "updatedAt": "2026-12-26T23:54:06.935Z"
+   "updatedAt": "2026-12-28T00:21:49.221Z"
   },
   "dex": {
-   "stores": 927,
-   "products": 1497,
-   "updatedAt": "2026-12-27T02:27:16.836Z"
+   "stores": 929,
+   "products": 1493,
+   "updatedAt": "2026-12-28T02:47:55.255Z"
   },
   "op": {
    "stores": 502,
    "products": 8119,
-   "updatedAt": "2026-12-27T06:50:03.868Z"
+   "updatedAt": "2026-12-28T07:43:19.291Z"
   },
   "mtg": {
    "stores": 857,
-   "products": 1606,
-   "updatedAt": "2026-12-27T02:31:28.948Z"
+   "products": 1605,
+   "updatedAt": "2026-12-28T02:49:44.094Z"
   },
   "wargame": {
    "stores": 398,
-   "products": 6636,
-   "updatedAt": "2026-12-26T23:08:59.485Z"
+   "products": 6635,
+   "updatedAt": "2026-12-27T23:16:05.852Z"
   },
   "figure": {
-   "stores": 201,
-   "products": 2982,
-   "updatedAt": "2026-12-26T15:07:14.126Z"
+   "stores": 199,
+   "products": 2993,
+   "updatedAt": "2026-12-27T14:58:48.525Z"
   },
   "kaeyoung": {
    "stores": 173,
@@ -40,32 +40,32 @@
   "cam": {
    "stores": 33,
    "products": 1050,
-   "updatedAt": "2026-12-27T05:47:20.793Z"
+   "updatedAt": "2026-12-28T01:07:10.069Z"
   },
   "gundam": {
-   "stores": 389,
+   "stores": 388,
    "products": 138,
-   "updatedAt": "2026-12-26T21:50:45.211Z"
+   "updatedAt": "2026-12-27T22:17:18.101Z"
   },
   "lorcana": {
    "stores": 612,
    "products": 376,
-   "updatedAt": "2026-12-26T13:05:18.314Z"
+   "updatedAt": "2026-12-27T13:19:00.522Z"
   },
   "ygo": {
-   "stores": 602,
+   "stores": 601,
    "products": 1350,
-   "updatedAt": "2026-12-27T05:40:10.025Z"
+   "updatedAt": "2026-12-28T06:20:37.458Z"
   },
   "cyberpunk": {
    "stores": 259,
    "products": 17,
-   "updatedAt": "2026-12-27T05:49:54.358Z"
+   "updatedAt": "2026-12-28T06:41:59.304Z"
   },
   "bandai": {
    "stores": 413,
-   "products": 247,
-   "updatedAt": "2026-12-26T09:54:45.667Z"
+   "products": 248,
+   "updatedAt": "2026-12-27T10:15:04.671Z"
   }
  }
 }
