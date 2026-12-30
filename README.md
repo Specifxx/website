@@ -6,7 +6,7 @@ Bill's personal site, built with **Next.js 16**, **TypeScript**, **Tailwind CSS 
 
 - **Hero** — taped-on polaroids and a "what is Bill probably doing right now" Sydney clock.
 - **About** — bio plus the numbers, written up as a receipt.
-- **Compare Empire**, **Work**, **Projects**, **Certifications**, **Skills**, **Timeline**.
+- **Compare Empire**, **Work**, **Certifications**, **Skills**, **Timeline**.
 - **Off the clock** — hobbies, a badminton rally mini-game, and a deck of "Bill cards" to draw.
 - **Contact** — email + GitHub/LinkedIn.
 
@@ -27,7 +27,7 @@ npm run lint     # eslint
 All copy lives in plain data files — no need to touch the components:
 
 - `src/data/profile.ts` — name, tagline, location, email, stats, about text, skills, timeline.
-- `src/data/projects.ts` — the project gallery. Each entry has a title, blurb, domain, tags, repo link, and optional `demo` URL and `metric`.
+- `src/data/suite.ts` — the Compare Empire sites, the only projects the site features.
 
 Design tokens (colors, accent, fonts) live as CSS variables at the top of `src/app/globals.css`.
 
