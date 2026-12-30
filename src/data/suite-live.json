@@ -1,36 +1,36 @@
 {
  "v": 1,
- "fetchedAt": "2026-12-29T10:00:20.267Z",
+ "fetchedAt": "2026-12-30T09:52:59.208Z",
  "sites": {
   "rift": {
    "stores": 287,
    "products": 2781,
-   "updatedAt": "2026-12-29T03:55:11.510Z"
+   "updatedAt": "2026-12-30T01:50:02.048Z"
   },
   "dex": {
-   "stores": 929,
-   "products": 1495,
-   "updatedAt": "2026-12-29T04:37:16.508Z"
+   "stores": 926,
+   "products": 1497,
+   "updatedAt": "2026-12-30T03:26:12.307Z"
   },
   "op": {
    "stores": 499,
-   "products": 8124,
-   "updatedAt": "2026-12-29T02:45:02.314Z"
+   "products": 8125,
+   "updatedAt": "2026-12-30T00:52:08.415Z"
   },
   "mtg": {
-   "stores": 858,
+   "stores": 856,
    "products": 1608,
-   "updatedAt": "2026-12-29T04:38:09.507Z"
+   "updatedAt": "2026-12-30T03:29:49.952Z"
   },
   "wargame": {
    "stores": 398,
-   "products": 6630,
-   "updatedAt": "2026-12-29T02:55:24.990Z"
+   "products": 6624,
+   "updatedAt": "2026-12-30T01:07:17.361Z"
   },
   "figure": {
-   "stores": 201,
-   "products": 2998,
-   "updatedAt": "2026-12-28T18:00:27.978Z"
+   "stores": 199,
+   "products": 2996,
+   "updatedAt": "2026-12-29T16:54:39.577Z"
   },
   "kaeyoung": {
    "stores": 173,
@@ -40,32 +40,32 @@
   "cam": {
    "stores": 33,
    "products": 1050,
-   "updatedAt": "2026-12-29T07:09:52.166Z"
+   "updatedAt": "2026-12-30T06:30:14.178Z"
   },
   "gundam": {
    "stores": 388,
    "products": 138,
-   "updatedAt": "2026-12-29T01:54:54.779Z"
+   "updatedAt": "2026-12-29T23:38:54.072Z"
   },
   "lorcana": {
    "stores": 612,
    "products": 376,
-   "updatedAt": "2026-12-28T16:41:44.006Z"
+   "updatedAt": "2026-12-29T15:01:57.864Z"
   },
   "ygo": {
    "stores": 602,
-   "products": 1350,
-   "updatedAt": "2026-12-29T07:01:24.939Z"
+   "products": 1355,
+   "updatedAt": "2026-12-30T06:15:46.916Z"
   },
   "cyberpunk": {
    "stores": 259,
    "products": 17,
-   "updatedAt": "2026-12-29T07:12:49.885Z"
+   "updatedAt": "2026-12-30T06:34:40.408Z"
   },
   "bandai": {
    "stores": 413,
    "products": 248,
-   "updatedAt": "2026-12-28T11:25:01.533Z"
+   "updatedAt": "2026-12-29T10:55:39.885Z"
   }
  }
 }
