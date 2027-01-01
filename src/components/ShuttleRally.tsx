@@ -171,7 +171,7 @@ export function ShuttleRally() {
   );
 
   return (
-    <div className="flex flex-col border border-[var(--border-strong)] bg-surface">
+    <div className="flex flex-col overflow-hidden rounded-xl border border-[var(--border)] shadow-[var(--shadow)] bg-surface">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 border-b border-[var(--border)] px-4 py-2.5">
         <p className="font-[family-name:var(--font-display)] text-lg text-foreground">
           Keep the rally going
@@ -214,7 +214,7 @@ export function ShuttleRally() {
 
         {phase !== "playing" ? (
           <div className="pointer-events-none absolute inset-x-0 bottom-6 px-4 text-center">
-            <p className="hand text-2xl text-accent">
+            <p className="subhead text-xl">
               {phase === "ready" ? "tap the shuttle to serve" : quip(score)}
             </p>
             {phase === "over" ? (
@@ -244,7 +244,7 @@ function Shuttlecock() {
       <path d="M10.5 11 L29.5 11 M12.5 18 L27.5 18" stroke="var(--foreground)" strokeWidth="1" opacity="0.4" />
       {/* band + cork */}
       <rect x="14.5" y="24" width="11" height="4" rx="1" fill="var(--accent)" />
-      <path d="M14.5 28 Q20 39 25.5 28 Z" fill="#e9dcc2" stroke="var(--foreground)" strokeWidth="1.6" />
+      <path d="M14.5 28 Q20 39 25.5 28 Z" fill="#dfe9e5" stroke="var(--foreground)" strokeWidth="1.6" />
     </svg>
   );
 }

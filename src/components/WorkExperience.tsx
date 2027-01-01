@@ -30,7 +30,7 @@ export function WorkExperience() {
         </div>
 
         <Reveal>
-          <div className="relative rounded-md border border-[var(--border)] bg-surface p-6 sm:p-8">
+          <div className="relative rounded-xl border border-[var(--border)] bg-surface p-6 sm:p-8">
             <ol className="max-h-[560px] space-y-6 overflow-y-auto pr-2 sm:max-h-[640px]">
               {clientEngagements.map((engagement) => (
                 <li

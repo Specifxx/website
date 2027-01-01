@@ -11,7 +11,7 @@ export function Hobbies() {
 
       <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         <Reveal>
-          <ul className="divide-y divide-dashed divide-[var(--border-strong)] border-y border-dashed border-[var(--border-strong)]">
+          <ul className="divide-y divide-[var(--border-strong)] border-y border-[var(--border-strong)]">
             {hobbies.map((hobby) => (
               <li key={hobby.title} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 py-3.5">
                 <span className="font-[family-name:var(--font-display)] text-xl text-foreground">
@@ -23,8 +23,8 @@ export function Hobbies() {
               </li>
             ))}
           </ul>
-          <p className="hand mt-5 -rotate-1 text-2xl text-accent">
-            badminton is the big one. have a go &rarr;
+          <p className="subhead mt-5 text-xl">
+            Badminton is the big one. Have a go.
           </p>
         </Reveal>
 

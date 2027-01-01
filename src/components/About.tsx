@@ -36,23 +36,16 @@ export function About() {
           </div>
         </Reveal>
 
-        {/* The numbers, written up like a receipt */}
+        {/* The numbers, in one plain panel */}
         <Reveal delay={0.1}>
-          <div className="relative rotate-[0.6deg] border border-[var(--border-strong)] bg-surface px-6 pb-6 pt-5 font-mono text-sm shadow-[4px_4px_0_var(--border)]">
-            <p className="text-center text-xs uppercase tracking-[0.2em] text-faint">
-              Bill Yang &middot; the numbers
-            </p>
-            <hr aria-hidden className="mt-2 border-0 border-t-2 border-dashed border-[var(--border-strong)]" />
-            <dl className="mt-4 mb-4 space-y-3.5">
+          <div className="rounded-xl border border-[var(--border)] bg-surface p-6 text-sm shadow-[var(--shadow)] sm:p-7">
+            <h3 className="text-xl text-foreground">The numbers</h3>
+            <dl className="mt-3 divide-y divide-[var(--border)]">
               {profile.stats.map((stat) => (
-                <div key={stat.label}>
-                  <div className="flex items-baseline gap-2">
+                <div key={stat.label} className="py-3.5 last:pb-0">
+                  <div className="flex items-baseline justify-between gap-6">
                     <dt className="min-w-0 text-muted">{stat.label}</dt>
-                    <span
-                      aria-hidden
-                      className="min-w-4 flex-1 translate-y-[-3px] border-b border-dotted border-[var(--border-strong)]"
-                    />
-                    <dd className="shrink-0 text-base font-medium text-foreground">
+                    <dd className="shrink-0 font-[family-name:var(--font-display)] text-2xl leading-none text-foreground">
                       {stat.value}
                     </dd>
                   </div>
@@ -75,10 +68,6 @@ export function About() {
                 </div>
               ))}
             </dl>
-            <hr aria-hidden className="mt-3 border-0 border-t-2 border-dashed border-[var(--border-strong)]" />
-            <p className="hand mt-2 -rotate-2 text-center text-2xl text-accent">
-              not bad for a side project
-            </p>
           </div>
         </Reveal>
       </div>

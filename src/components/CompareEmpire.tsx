@@ -36,7 +36,7 @@ function SiteCard({ site }: { site: SuiteSite }) {
       href={site.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="card-glow group flex h-full flex-col rounded-md border border-[var(--border)] bg-surface p-5"
+      className="card-glow group flex h-full flex-col rounded-xl border border-[var(--border)] bg-surface p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2.5">
@@ -100,7 +100,7 @@ function ClusterBlock({
           {count} {count === 1 ? "site" : "sites"}
         </span>
       </Reveal>
-      <div className={`grid gap-4 sm:grid-cols-2 ${cols}`}>
+      <div className={`grid gap-4 ${cols}`}>
         {sites.map((site, i) => (
           <Reveal key={site.name} delay={(i % 4) * 0.05} className="h-full">
             <SiteCard site={site} />
@@ -148,7 +148,7 @@ export function CompareEmpireFull() {
                     </span>
                   ) : null}
                 </dt>
-                <dd className="order-1 font-[family-name:var(--font-display)] text-4xl font-semibold text-foreground">
+                <dd className="order-1 font-[family-name:var(--font-display)] text-5xl text-foreground">
                   {s.value}
                 </dd>
               </div>
@@ -159,7 +159,7 @@ export function CompareEmpireFull() {
         {/* Traffic across every site */}
         <Reveal delay={0.05} className="mt-6">
           <figure>
-            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
               <Image
                 src={suiteProof.src}
                 alt={suiteProof.alt}
@@ -176,7 +176,7 @@ export function CompareEmpireFull() {
 
         {/* Flagship */}
         <Reveal delay={0.05} className="mt-6">
-          <article className="relative overflow-hidden rounded-md border border-accent/30 bg-surface p-6 sm:p-8">
+          <article className="relative overflow-hidden rounded-xl border border-accent/30 bg-surface p-6 sm:p-8">
             <div className="relative">
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/50 px-3 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-accent">
@@ -230,16 +230,16 @@ export function CompareEmpireFull() {
         </Reveal>
 
         {/* The rest of the suite: cards get a full row, hobby and tech share one */}
-        <ClusterBlock cluster="Trading cards" className="mt-12" cols="lg:grid-cols-4" />
+        <ClusterBlock cluster="Trading cards" className="mt-12" cols="sm:grid-cols-2 lg:grid-cols-4" />
         <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-5 lg:gap-6">
-          <ClusterBlock cluster="Hobby" cols="" className="lg:col-span-2" />
-          <ClusterBlock cluster="Tech" cols="" className="lg:col-span-2" />
-          <ClusterBlock cluster="Beauty" cols="sm:grid-cols-1" />
+          <ClusterBlock cluster="Hobby" cols="sm:grid-cols-2" className="lg:col-span-2" />
+          <ClusterBlock cluster="Tech" cols="sm:grid-cols-2" className="lg:col-span-2" />
+          <ClusterBlock cluster="Beauty" cols="" />
         </div>
 
         {/* How it runs */}
         <Reveal className="mt-14">
-          <div className="rounded-md border border-[var(--border)] bg-background-soft p-6 sm:p-8">
+          <div className="rounded-xl border border-[var(--border)] bg-background-soft p-6 sm:p-8">
             <h3 className="text-lg font-semibold tracking-tight text-foreground">
               How one person runs fourteen sites
             </h3>
@@ -288,7 +288,7 @@ export function CompareEmpire() {
             {homeStats.map((s) => (
               <div key={s.label} className="flex flex-col pr-4">
                 <dt className="order-2 mt-1.5 text-xs leading-snug text-muted">{s.label}</dt>
-                <dd className="order-1 font-[family-name:var(--font-display)] text-4xl font-semibold text-foreground">
+                <dd className="order-1 font-[family-name:var(--font-display)] text-5xl text-foreground">
                   {s.value}
                 </dd>
               </div>
@@ -298,7 +298,7 @@ export function CompareEmpire() {
 
         <Reveal delay={0.05} className="mt-6">
           <figure>
-            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
               <Image
                 src={suiteProof.src}
                 alt={suiteProof.alt}
@@ -314,9 +314,9 @@ export function CompareEmpire() {
         </Reveal>
 
         <Reveal delay={0.1} className="mt-8">
-          <div className="flex flex-col gap-5 rounded-md border border-[var(--border)] bg-background-soft p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="flex flex-col gap-5 rounded-xl border border-[var(--border)] bg-background-soft p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <p className="text-sm leading-relaxed text-muted">
-              <span className="hand mr-1 text-xl text-accent">the sites:</span>
+              <span className="mr-1 font-medium text-foreground">The sites:</span>
               {names.join(" · ")}
             </p>
             <Link

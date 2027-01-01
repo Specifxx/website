@@ -7,13 +7,13 @@ import { NowInSydney } from "./NowInSydney";
 
 export function Hero() {
   return (
-    <section id="top" className="relative pt-28 pb-16 sm:pt-36 sm:pb-24">
+    <section id="top" className="relative isolate pt-28 pb-16 sm:pt-36 sm:pb-24">
+      <div aria-hidden className="hero-wash" />
       <div className="mx-auto grid w-full max-w-6xl gap-14 px-5 sm:px-8 lg:grid-cols-[1.35fr_1fr] lg:items-center">
         <div>
-          <p className="hand -rotate-2 text-2xl text-accent sm:text-3xl">hi, I&apos;m</p>
+          <p className="subhead text-3xl sm:text-4xl">Hi, I&apos;m</p>
           <h1 className="mt-1 text-6xl leading-[0.95] sm:text-8xl">
             {profile.name}
-            <span className="text-accent">.</span>
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-foreground sm:text-xl">
@@ -60,13 +60,9 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Photos, taped to the page */}
-        <div className="relative mx-auto w-full max-w-[17rem] pb-24 sm:max-w-[22rem] lg:pb-28">
-          <figure className="relative rotate-[2.5deg] bg-[#fffdf7] p-3 pb-12 shadow-[0_1px_2px_rgba(0,0,0,0.12),0_12px_28px_-12px_rgba(40,30,15,0.45)] transition-transform duration-300 hover:rotate-0">
-            <span
-              aria-hidden
-              className="absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3 bg-[#f3d98b]/80 mix-blend-multiply"
-            />
+        {/* Portrait, with the in-flight photo tucked under it */}
+        <div className="relative mx-auto w-full max-w-[18rem] pb-20 sm:max-w-[23rem]">
+          <figure className="overflow-hidden rounded-2xl border border-[var(--border)] bg-white shadow-[var(--shadow)]">
             <Image
               src="/bill-yang.png"
               alt={`Portrait of ${profile.name}`}
@@ -75,9 +71,6 @@ export function Hero() {
               priority
               className="aspect-square w-full object-cover"
             />
-            <figcaption className="hand absolute bottom-2.5 right-5 rotate-[-3deg] text-2xl text-[#2b251d]">
-              that&apos;s me
-            </figcaption>
           </figure>
           <PlaneBubble />
         </div>
