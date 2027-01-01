@@ -63,7 +63,7 @@ export function NowInSydney() {
   const g = guess(hour, day);
 
   return (
-    <div className="inline-block rounded-md border border-dashed border-[var(--border-strong)] px-3.5 py-2.5 text-sm">
+    <div className="inline-block rounded-lg border border-[var(--border)] bg-surface px-4 py-2.5 text-sm">
       <span className="text-muted">
         <span className="font-mono text-xs text-faint">It&apos;s {label} in Sydney.</span>
         <br />

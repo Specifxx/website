@@ -23,7 +23,7 @@ export function Certifications() {
             delay={i * 0.06}
             className={group.certs.length > 5 ? "lg:col-span-2" : ""}
           >
-            <div className="h-full rounded-md border border-[var(--border)] bg-surface p-6">
+            <div className="h-full rounded-xl border border-[var(--border)] bg-surface p-6">
               <div className="mb-5 flex items-center gap-3">
                 <div>
                   <h3 className="text-sm font-semibold text-foreground">

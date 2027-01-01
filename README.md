@@ -4,9 +4,9 @@ Bill's personal site, built with **Next.js 16**, **TypeScript**, **Tailwind CSS 
 
 ## Sections
 
-- **Hero** — taped-on polaroids and a "what is Bill probably doing right now" Sydney clock.
-- **About** — bio plus the numbers, written up as a receipt.
-- **Compare Empire**, **Work**, **Projects**, **Certifications**, **Skills**, **Timeline**.
+- **Hero** — portrait and in-flight photo and a "what is Bill probably doing right now" Sydney clock.
+- **About** — bio plus the numbers in one panel.
+- **Compare Empire**, **ApplyNoFurther**, **Work**, **Projects**, **Certifications**, **Skills**, **Timeline**.
 - **Off the clock** — hobbies, a badminton rally mini-game, and a deck of "Bill cards" to draw.
 - **Contact** — email + GitHub/LinkedIn.
 

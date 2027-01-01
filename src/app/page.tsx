@@ -2,6 +2,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { TechMarquee } from "@/components/TechMarquee";
 import { About } from "@/components/About";
+import { ApplyNoFurther } from "@/components/ApplyNoFurther";
 import { CompareEmpire } from "@/components/CompareEmpire";
 import { WorkExperience } from "@/components/WorkExperience";
 import { Projects } from "@/components/Projects";
@@ -23,6 +24,7 @@ export default function Home() {
         <TechMarquee />
         <About />
         <CompareEmpire />
+        <ApplyNoFurther />
         <WorkExperience />
         <Projects />
         <Certifications />

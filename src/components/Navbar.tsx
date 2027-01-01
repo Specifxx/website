@@ -72,9 +72,8 @@ export function Navbar() {
           className="group flex items-center gap-2.5 text-sm font-semibold tracking-tight"
           onClick={() => setMobileOpen(false)}
         >
-          <span className="font-[family-name:var(--font-display)] text-lg font-semibold text-foreground">
+          <span className="font-[family-name:var(--font-display)] text-xl font-medium text-foreground">
             {profile.name}
-            <span className="text-accent">.</span>
           </span>
         </a>
 
@@ -95,8 +94,8 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center md:flex">
-          <a href="#contact" className="btn-ink !py-1.5 !text-sm">
-            Say hi
+          <a href="#contact" className="btn-ink !px-4 !py-2 !text-sm">
+            Get in touch
           </a>
         </div>
 
@@ -158,7 +157,7 @@ export function Navbar() {
               className="btn-ink flex-1 justify-center"
             >
               <Mail className="h-4 w-4" />
-              Say hi
+              Get in touch
             </a>
           </div>
         </div>

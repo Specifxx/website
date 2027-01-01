@@ -1,16 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Caveat, Fraunces, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { IBM_Plex_Mono, IBM_Plex_Sans, Newsreader } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { profile } from "@/data/profile";
 import { EasterEggs } from "@/components/EasterEggs";
 
-// A serif with some character for headings, a plain workhorse for body copy,
-// and a handwriting face for the scribbled margin notes.
-const display = Fraunces({
+// A light editorial serif for headings, a plain workhorse for body copy, and a
+// mono for labels and figures.
+const display = Newsreader({
   variable: "--font-display",
   subsets: ["latin"],
-  axes: ["SOFT", "WONK", "opsz"],
+  axes: ["opsz"],
 });
 
 const sans = IBM_Plex_Sans({
@@ -23,12 +23,6 @@ const mono = IBM_Plex_Mono({
   variable: "--font-code",
   subsets: ["latin"],
   weight: ["400", "500"],
-});
-
-const hand = Caveat({
-  variable: "--font-hand",
-  subsets: ["latin"],
-  weight: ["500", "700"],
 });
 
 const description =
@@ -44,8 +38,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f5f0e6" },
-    { media: "(prefers-color-scheme: dark)", color: "#191713" },
+    { media: "(prefers-color-scheme: light)", color: "#f8f8f4" },
+    { media: "(prefers-color-scheme: dark)", color: "#071a18" },
   ],
 };
 
@@ -118,7 +112,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${display.variable} ${sans.variable} ${mono.variable} ${hand.variable} h-full antialiased`}
+      className={`${display.variable} ${sans.variable} ${mono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <script

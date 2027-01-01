@@ -47,7 +47,7 @@ export function EasterEggs() {
 
     console.log(
       "%cHey, you opened the console.%c\nThis site is hand-tuned by Bill (with Claude Code riding shotgun).\nIf you like poking at things, try typing \"knicks\" on the page.",
-      "font: 600 16px Georgia, serif; color: #c8401c",
+      "font: 600 16px Georgia, serif; color: #0f766e",
       "font: 13px monospace; color: inherit"
     );
     return () => {
@@ -63,7 +63,7 @@ export function EasterEggs() {
       {pieces.map((p) => (
         <span key={p.id} className="confetti-piece" style={p.style} />
       ))}
-      <div className="fixed bottom-6 left-1/2 z-[101] w-max max-w-[90vw] -translate-x-1/2 rounded-md border-2 border-[#006BB6] bg-[#F58426] px-5 py-3 text-center font-[family-name:var(--font-display)] text-lg font-semibold text-white shadow-[4px_4px_0_#006BB6]">
+      <div className="fixed bottom-6 left-1/2 z-[101] w-max max-w-[90vw] -translate-x-1/2 rounded-md border border-[#006BB6] bg-[#F58426] px-5 py-3 text-center font-[family-name:var(--font-display)] text-lg font-semibold text-white shadow-lg">
         Let&apos;s go Knicks. This is the year. (It&apos;s always the year.)
       </div>
     </div>

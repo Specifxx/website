@@ -7,7 +7,7 @@ export function Footer() {
         <p className="text-xs">
           © {new Date().getFullYear()} {profile.name}. Made in Sydney, some of it
           at 40,000 ft.{" "}
-          <span className="hand text-base text-accent">psst: type &ldquo;knicks&rdquo;</span>
+          <span className="text-accent">Psst: type &ldquo;knicks&rdquo;</span>
         </p>
         <div className="flex items-center gap-5">
           <a

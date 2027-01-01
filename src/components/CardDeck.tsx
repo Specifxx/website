@@ -139,8 +139,8 @@ export function CardDeck() {
             <CardBack />
           </span>
         ))}
-        <span className="hand absolute -bottom-9 left-1/2 w-max -translate-x-1/2 text-xl text-accent">
-          {left === 0 ? "out of cards. shuffle?" : drawn === 0 ? "draw a card" : `${left} left in the deck`}
+        <span className="absolute -bottom-9 left-1/2 w-max -translate-x-1/2 text-sm font-medium text-accent">
+          {left === 0 ? "Out of cards. Shuffle?" : drawn === 0 ? "Draw a card" : `${left} left in the deck`}
         </span>
       </button>
 
@@ -148,9 +148,9 @@ export function CardDeck() {
       <div className="flip-card h-[21rem] w-60 max-w-full shrink-0">
         <div className={`flip-inner h-full w-full ${flipped ? "is-flipped" : ""}`}>
           <div className="flip-face">
-            <div className="grid h-full w-full place-items-center rounded-lg border-2 border-dashed border-[var(--border-strong)] p-6 text-center">
-              <p className="hand text-2xl text-faint">
-                your card
+            <div className="grid h-full w-full place-items-center rounded-lg border border-[var(--border-strong)] p-6 text-center">
+              <p className="text-sm text-faint">
+                Your card
                 <br />
                 goes here
               </p>
@@ -165,15 +165,15 @@ export function CardDeck() {
 
 function CardBack() {
   return (
-    <span className="block h-full w-full rounded-lg border-2 border-foreground bg-accent p-2 shadow-[2px_2px_0_var(--shadow-ink)]">
+    <span className="block h-full w-full rounded-lg border border-[#0b4f4a] bg-[#0f766e] p-2 shadow-[var(--shadow)]">
       <span
-        className="grid h-full w-full place-items-center rounded-md border border-on-accent/50"
+        className="grid h-full w-full place-items-center rounded-md border border-white/40"
         style={{
           backgroundImage:
             "repeating-linear-gradient(45deg, transparent 0 7px, rgba(255,255,255,0.14) 7px 8px), repeating-linear-gradient(-45deg, transparent 0 7px, rgba(255,255,255,0.14) 7px 8px)",
         }}
       >
-        <span className="grid h-16 w-16 place-items-center rounded-full border-2 border-on-accent/80 bg-accent font-[family-name:var(--font-display)] text-2xl font-semibold text-on-accent">
+        <span className="grid h-16 w-16 place-items-center rounded-full border border-white/70 bg-[#0f766e] font-[family-name:var(--font-display)] text-2xl text-white">
           BY
         </span>
       </span>
@@ -183,37 +183,37 @@ function CardBack() {
 
 function CardFace({ card }: { card: BillCard }) {
   return (
-    <div className="flex h-full w-full flex-col rounded-lg border-2 border-foreground bg-[#fffaf0] p-2.5 text-[#1f1b16] shadow-[4px_4px_0_var(--shadow-ink)]">
-      <div className="flex items-center justify-between gap-2 rounded-sm border border-[#1f1b16]/40 bg-[#f1e4c8] px-2 py-1">
+    <div className="flex h-full w-full flex-col rounded-lg border border-[#06302b]/25 bg-[#f6faf8] p-2.5 text-[#06302b] shadow-[var(--shadow)]">
+      <div className="flex items-center justify-between gap-2 rounded-sm border border-[#06302b]/40 bg-[#e1eeea] px-2 py-1">
         <span className="font-[family-name:var(--font-display)] text-[0.95rem] font-semibold leading-tight">
           {card.name}
         </span>
-        <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#c8401c] font-mono text-xs font-medium text-white">
+        <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#0f766e] font-mono text-xs font-medium text-white">
           {card.cost}
         </span>
       </div>
       <div
         aria-hidden
-        className="mt-2 grid h-24 place-items-center rounded-sm border border-[#1f1b16]/30 font-[family-name:var(--font-display)] text-4xl"
+        className="mt-2 grid h-24 place-items-center rounded-sm border border-[#06302b]/30 font-[family-name:var(--font-display)] text-4xl"
         style={{
           background:
-            "radial-gradient(circle at 30% 30%, #f8e7bd 0, transparent 60%), repeating-linear-gradient(135deg, #efe2c6 0 6px, #e8d8b6 6px 12px)",
+            "radial-gradient(circle at 30% 30%, #f2faf8 0, transparent 60%), repeating-linear-gradient(135deg, #dcebe7 0 6px, #d0e4de 6px 12px)",
         }}
       >
         {card.stat}
       </div>
-      <p className="mt-2 rounded-sm border border-[#1f1b16]/40 bg-[#f1e4c8] px-2 py-0.5 text-[0.7rem] font-medium italic">
+      <p className="mt-2 rounded-sm border border-[#06302b]/40 bg-[#e1eeea] px-2 py-0.5 text-[0.7rem] font-medium italic">
         {card.type}
       </p>
-      <div className="mt-2 flex-1 rounded-sm border border-[#1f1b16]/30 bg-[#fffdf7] px-2.5 py-2 text-[0.8rem] leading-snug">
+      <div className="mt-2 flex-1 rounded-sm border border-[#06302b]/30 bg-[#ffffff] px-2.5 py-2 text-[0.8rem] leading-snug">
         <p>{card.text}</p>
         {card.flavor ? (
-          <p className="mt-2 font-[family-name:var(--font-display)] text-[0.78rem] italic text-[#5a5246]">
+          <p className="mt-2 font-[family-name:var(--font-display)] text-[0.78rem] italic text-[#42605b]">
             {card.flavor}
           </p>
         ) : null}
       </div>
-      <p className="mt-1.5 text-right font-mono text-[0.6rem] text-[#5a5246]">billyang.site &middot; 1st edition</p>
+      <p className="mt-1.5 text-right font-mono text-[0.6rem] text-[#42605b]">billyang.site &middot; 1st edition</p>
     </div>
   );
 }

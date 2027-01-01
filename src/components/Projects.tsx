@@ -17,7 +17,7 @@ import {
 function SpotlightCard({ project, index }: { project: Project; index: number }) {
   return (
     <Reveal delay={index * 0.1}>
-      <article className="card-glow relative flex h-full flex-col overflow-hidden rounded-md border border-[var(--border)] bg-surface p-7 sm:p-8">
+      <article className="card-glow relative flex h-full flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-surface p-7 sm:p-8">
 
         <div className="relative mb-6 flex items-start justify-between gap-4">
           <div>
@@ -65,7 +65,7 @@ function SpotlightCard({ project, index }: { project: Project; index: number }) 
 
         {project.proof ? (
           <figure className="relative mt-6">
-            <div className="overflow-hidden rounded-md border border-[var(--border)] bg-white p-3">
+            <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white p-3">
               <Image
                 src={project.proof.src}
                 alt={project.proof.alt}
@@ -131,7 +131,7 @@ function ProjectCard({ project }: { project: Project }) {
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.97 }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-      className="card-glow group flex flex-col rounded-md border border-[var(--border)] bg-surface p-6"
+      className="card-glow group flex flex-col rounded-xl border border-[var(--border)] bg-surface p-6"
     >
       <div className="mb-5 flex items-start justify-between gap-4">
         <div className="flex flex-wrap items-center gap-2">

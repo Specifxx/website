@@ -20,11 +20,10 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="border-t border-[var(--border-strong)] bg-background-soft">
+    <section id="contact" className="band">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <Reveal className="max-w-3xl">
-          <p className="hand -rotate-1 text-2xl text-accent sm:text-3xl">so,</p>
-          <h2 className="text-4xl leading-tight sm:text-6xl">Say hi.</h2>
+          <h2 className="text-4xl leading-tight sm:text-6xl">Get in touch</h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
             Data and AI delivery, a collaboration, a question about running
             fourteen websites on your own, or a badminton game in Sydney. Email
@@ -46,8 +45,8 @@ export function Contact() {
             >
               {copied ? <Check className="h-4 w-4 text-accent" /> : <Copy className="h-4 w-4" />}
             </button>
-            <span aria-live="polite" className="hand text-xl text-accent">
-              {copied ? "copied!" : ""}
+            <span aria-live="polite" className="text-sm text-accent">
+              {copied ? "Copied" : ""}
             </span>
           </div>
 
