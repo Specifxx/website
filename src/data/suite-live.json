@@ -1,36 +1,36 @@
 {
  "v": 1,
- "fetchedAt": "2027-01-01T10:13:00.901Z",
+ "fetchedAt": "2027-01-02T09:36:09.971Z",
  "sites": {
   "rift": {
    "stores": 286,
    "products": 2786,
-   "updatedAt": "2027-01-01T01:34:51.562Z"
+   "updatedAt": "2027-01-02T01:50:10.626Z"
   },
   "dex": {
    "stores": 923,
    "products": 1486,
-   "updatedAt": "2027-01-01T03:43:14.491Z"
+   "updatedAt": "2027-01-02T04:06:07.481Z"
   },
   "op": {
-   "stores": 500,
-   "products": 8126,
-   "updatedAt": "2027-01-01T00:45:07.535Z"
+   "stores": 559,
+   "products": 8127,
+   "updatedAt": "2027-01-02T08:04:42.686Z"
   },
   "mtg": {
-   "stores": 856,
-   "products": 1731,
-   "updatedAt": "2027-01-01T03:46:40.930Z"
+   "stores": 858,
+   "products": 1732,
+   "updatedAt": "2027-01-02T04:09:43.336Z"
   },
   "wargame": {
-   "stores": 398,
-   "products": 6734,
-   "updatedAt": "2027-01-01T01:04:32.409Z"
+   "stores": 396,
+   "products": 6735,
+   "updatedAt": "2027-01-02T01:09:47.555Z"
   },
   "figure": {
-   "stores": 201,
-   "products": 2997,
-   "updatedAt": "2026-12-31T16:44:49.471Z"
+   "stores": 200,
+   "products": 3004,
+   "updatedAt": "2027-01-01T17:12:06.885Z"
   },
   "kaeyoung": {
    "stores": 173,
@@ -38,34 +38,34 @@
    "updatedAt": "2026-12-18T13:20:45.117Z"
   },
   "cam": {
-   "stores": 33,
+   "stores": 34,
    "products": 1050,
-   "updatedAt": "2027-01-01T06:57:13.867Z"
+   "updatedAt": "2027-01-02T06:19:11.055Z"
   },
   "gundam": {
    "stores": 389,
    "products": 138,
-   "updatedAt": "2026-12-31T23:37:26.573Z"
+   "updatedAt": "2027-01-01T23:38:06.903Z"
   },
   "lorcana": {
    "stores": 612,
    "products": 376,
-   "updatedAt": "2026-12-31T14:33:42.901Z"
+   "updatedAt": "2027-01-01T23:48:32.645Z"
   },
   "ygo": {
    "stores": 599,
    "products": 1357,
-   "updatedAt": "2027-01-01T06:48:42.288Z"
+   "updatedAt": "2027-01-02T06:04:12.493Z"
   },
   "cyberpunk": {
    "stores": 259,
    "products": 17,
-   "updatedAt": "2027-01-01T06:58:57.204Z"
+   "updatedAt": "2027-01-02T06:24:37.475Z"
   },
   "bandai": {
-   "stores": 411,
+   "stores": 410,
    "products": 248,
-   "updatedAt": "2026-12-31T10:49:46.838Z"
+   "updatedAt": "2027-01-01T21:42:42.867Z"
   }
  }
 }
