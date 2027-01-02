@@ -16,7 +16,7 @@ export function WorkExperience() {
             index="03"
             kicker="the day job, so far"
             title="Where I've worked"
-            description="Consulting engagements from my time at Deloitte (Feb 2023 – Aug 2026), most recent first. Client names are withheld per standard consulting confidentiality practice."
+            description="My work at Novigi, then engagements from my time at Deloitte (Feb 2023 – Aug 2026), most recent first. Client names are withheld per standard consulting confidentiality practice."
           />
           <Reveal delay={0.1} className="mb-12">
             <Link
@@ -52,6 +52,21 @@ export function WorkExperience() {
                   <p className="mt-2 text-sm leading-relaxed text-muted">
                     {engagement.summary}
                   </p>
+                  {engagement.highlights ? (
+                    <ul className="mt-2 space-y-1.5">
+                      {engagement.highlights.map((highlight) => (
+                        <li
+                          key={highlight}
+                          className="flex gap-2.5 text-sm leading-relaxed text-muted"
+                        >
+                          <span aria-hidden className="text-accent">
+                            &ndash;
+                          </span>
+                          {highlight}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {engagement.tags.map((tag) => (
                       <span

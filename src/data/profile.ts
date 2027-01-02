@@ -125,7 +125,7 @@ export const timeline: TimelineItem[] = [
     title: "Senior Consultant, Data & AI",
     org: "Novigi",
     description:
-      "Leading data and AI consulting engagements for clients as a Senior Consultant.",
+      "Process mapping and future state design for a large superannuation administrator, focused on end-to-end insurance claims and on where AI and workflow automation can help.",
   },
   {
     period: "Feb 2023 – Aug 2026",

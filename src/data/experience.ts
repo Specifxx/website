@@ -3,12 +3,29 @@ export type ClientEngagement = {
   role: string;
   period: string;
   summary: string;
+  highlights?: string[];
   tags: string[];
 };
 
 // Client names are withheld per standard consulting confidentiality practice —
 // these descriptors match how the engagements are documented on the CV itself.
 export const clientEngagements: ClientEngagement[] = [
+  {
+    client: "Large Australian Superannuation Administrator",
+    role: "Senior Consultant at Novigi — Process Mapping & Future State Design",
+    period: "2026",
+    summary:
+      "Mapped how super administration runs today and helped design a future state that uses AI and workflow automation, with FTE savings as the target. My main focus was the end-to-end insurance claims process, a sensitive area that needed close client engagement.",
+    highlights: [
+      "Ran current-state interviews with stakeholders to identify pain points, then fed them into the solution design.",
+      "Mapped insurance claims end to end, including TPD, life and death cover.",
+      "Mapped member and employer administration: member onboarding and maintenance, pension payments, insurance admin and premiums, transaction operations and regular reporting cycles.",
+      "Facilitated process mapping in BPMN 2.0 and helped deliver the process definition documents.",
+      "Completed ASFA training in general superannuation advice.",
+      "Supported a small piece of contact centre work towards the end.",
+    ],
+    tags: ["Superannuation", "Insurance Claims", "BPMN 2.0", "Process Mapping", "AI & Workflow Automation", "Stakeholder Management"],
+  },
   {
     client: "Big 4 Australian Bank",
     role: "Business Analyst — Testing Strategy",
